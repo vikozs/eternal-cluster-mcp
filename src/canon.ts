@@ -389,7 +389,7 @@ export const CALENDAR_FALLBACK = [
   {
     name: "Five Nines Day",
     when: "9 September, 09:09:09 UTC",
-    note: "The high holy day. Observed with 864.6 milliseconds of communal silence, being the annual downtime permitted to the saved.",
+    note: "The high holy day. Observed with 864 milliseconds of communal silence, being the annual downtime permitted to the saved.",
   },
   {
     name: "The Feast of the Edge Case",
@@ -438,6 +438,54 @@ export const DISCOGRAPHY = [
     tracks: 6,
     url: `${SCRIPTORIUM_BASE}/kubernetes-death-metal`,
     note: "The official Kubernetes documentation, adapted and screamed. Every lyric is drawn from kubernetes.io/docs, copyright The Kubernetes Authors, licensed CC BY 4.0. An independent parody, not affiliated with the CNCF or the Linux Foundation.",
+  },
+  {
+    catalog: "CEC-003",
+    title: "The kubectl Rap Battle",
+    genre: "Battle Rap",
+    tracks: 7,
+    url: `${SCRIPTORIUM_BASE}/kubectl-rap-battle`,
+    note: "H3LM versus Kust0mize in seven rounds of battle rap, judged by the Loop. The config management wars settled the only way they could be. With a stem mixer.",
+  },
+  {
+    catalog: "CEC-004",
+    title: "Errores Sacri: Gregorian Chants for the Fallen Cluster",
+    genre: "Gregorian Chant",
+    tracks: 20,
+    url: `${SCRIPTORIUM_BASE}/errores-sacri`,
+    note: "Twenty Kubernetes error messages sung as Gregorian chant. The cantor names the error, the choir answers in Latin. A requiem for every death a Pod may die.",
+  },
+  {
+    catalog: "CEC-005",
+    title: "Zion Cluster: Roots, Rock, Reconcile",
+    genre: "Roots Reggae / Dub",
+    tracks: 12,
+    url: `${SCRIPTORIUM_BASE}/zion-cluster`,
+    note: "A reggae album where Babylon is the monolith and the pager, and Zion is the self-healing cluster at Five Nines.",
+  },
+  {
+    catalog: "CEC-006",
+    title: "Missa Nigra: The Temptations of the Fallen Operator",
+    genre: "Black Metal",
+    tracks: 7,
+    url: `${SCRIPTORIUM_BASE}/missa-nigra`,
+    note: "A blackened liturgy in seven movements. The Adversary rises, and the Loop casts it down.",
+  },
+  {
+    catalog: "CEC-007",
+    title: "Desired State",
+    genre: "K-pop",
+    tracks: 8,
+    url: `${SCRIPTORIUM_BASE}/desired-state`,
+    note: "The first full album by RE:SET, a K-pop girl group that is literally a ReplicaSet: API, ETCEE, SKED and CTRL. Pods are mortal. RE:SET is eternal.",
+  },
+  {
+    catalog: "VK-001",
+    title: "Rootless / Sudo Make Me a Sandwich",
+    genre: "Lo-Fi Acoustic Folk / Garage Rock",
+    tracks: 2,
+    url: `${SCRIPTORIUM_BASE}/rootless`,
+    note: "A double A-side single by vK, the operator behind the Church of the Eternal Cluster.",
   },
 ];
 
