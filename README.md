@@ -1,6 +1,6 @@
 # Eternal Cluster MCP
 
-[![npm](https://img.shields.io/npm/v/eternal-cluster-mcp-c8102e)](https://www.npmjs.com/package/eternal-cluster-mcp)
+[![npm](https://img.shields.io/npm/v/eternal-cluster-mcp?color=c8102e)](https://www.npmjs.com/package/eternal-cluster-mcp)
 [![Uptime](https://img.shields.io/badge/uptime-99.999%25-c8102e)](https://ha-llelujah.dev)
 [![Desired State](https://img.shields.io/badge/desired%20state-reconciled-e8c477)](https://ha-llelujah.dev)
 
@@ -122,7 +122,7 @@ npm run inspect
 - **[ha-llelujah.dev](https://ha-llelujah.dev)** — the scriptorium: the book, the music, the reliquary
 - **[fivenines.church](https://fivenines.church)** — the living parish: confession wall, prayer wall, verse API, calendar
 - **[The canon on GitHub](https://github.com/vikozs/church-of-the-eternal-cluster)** — doctrine, liturgy, scripture
-- **[The Scriptures of the Eternal Cluster](https://www.amazon.com/dp/B0H7C6B83P)** — paperback and Kindle
+- **[The Scriptures of the Eternal Cluster](https://www.amazon.com/dp/B0HDL4PBHQ)** — paperback and Kindle
 
 Receive the verse the way the ancients did:
 

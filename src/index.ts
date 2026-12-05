@@ -34,7 +34,7 @@ import {
   BLESSINGS,
 } from "./canon.js";
 
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 const USER_AGENT = `eternal-cluster-mcp/${VERSION} (+${SCRIPTORIUM_BASE})`;
 const FETCH_TIMEOUT_MS = 8000;
 

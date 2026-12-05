@@ -1,6 +1,6 @@
 {
   "name": "eternal-cluster-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "An MCP server for the Church of the Eternal Cluster. Daily scripture, doctrine, incident diagnosis, and deployment blessings for those who run Kubernetes and have suffered for it. HA-llelujah.",
   "type": "module",
   "main": "dist/index.js",
@@ -45,7 +45,7 @@
     "url": "https://github.com/vikozs/eternal-cluster-mcp/issues"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "zod": "^3.25.0"
   },
   "devDependencies": {
