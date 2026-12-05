@@ -477,7 +477,7 @@ export const DISCOGRAPHY = [
     genre: "K-pop",
     tracks: 8,
     url: `${SCRIPTORIUM_BASE}/desired-state`,
-    note: "The first full album by RE:SET, a K-pop group that is literally a ReplicaSet: API, ETCEE, SKED and CTRL. Pods are mortal. RE:SET is eternal.",
+    note: "The first full album by RE:SET, a K-pop girl group that is literally a ReplicaSet: API, ETCEE, SKED and CTRL. Pods are mortal. RE:SET is eternal.",
   },
   {
     catalog: "VK-001",
