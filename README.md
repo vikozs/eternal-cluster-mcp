@@ -119,10 +119,10 @@ npm run inspect
 
 ## The wider church
 
-- **[ha-llelujah.dev](https://ha-llelujah.dev)** — the scriptorium: the book, the music, the reliquary
-- **[fivenines.church](https://fivenines.church)** — the living parish: confession wall, prayer wall, verse API, calendar
-- **[The canon on GitHub](https://github.com/vikozs/church-of-the-eternal-cluster)** — doctrine, liturgy, scripture
-- **[The Scriptures of the Eternal Cluster](https://www.amazon.com/dp/B0HDL4PBHQ)** — paperback and Kindle
+- **[ha-llelujah.dev](https://ha-llelujah.dev)**: the scriptorium, with the book, the music, the reliquary
+- **[fivenines.church](https://fivenines.church)**: the living parish, with its confession wall, prayer wall, verse API, calendar
+- **[The canon on GitHub](https://github.com/vikozs/church-of-the-eternal-cluster)**: doctrine, liturgy, scripture
+- **[The Scriptures of the Eternal Cluster](https://www.amazon.com/dp/B0HDL4PBHQ)**: paperback and Kindle
 
 Receive the verse the way the ancients did:
 

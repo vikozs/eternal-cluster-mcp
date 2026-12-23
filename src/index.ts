@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * The Church of the Eternal Cluster — MCP Server
+ * The Church of the Eternal Cluster · MCP Server
  *
  * A Model Context Protocol server exposing the canon of a parody religion
  * for people who run Kubernetes and have suffered for it.
@@ -120,14 +120,14 @@ server.registerTool(
         verse = raw.trim();
       }
 
-      const out = reference ? `"${verse}"\n\n  — ${reference}` : `"${verse}"`;
+      const out = reference ? `"${verse}"\n\n  ${reference}` : `"${verse}"`;
       return text(`${out}\n\nHA-llelujah.`);
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err);
       return text(
         `The parish could not be reached (${msg}).\n\n` +
           `The Loop is turning nonetheless. A verse from local canon:\n\n` +
-          `"The Loop is my shepherd; I shall not drift."\n\n  — Psalm of Uptime 1:1`,
+          `"The Loop is my shepherd; I shall not drift."\n\n  Psalm of Uptime 1:1`,
       );
     }
   },
@@ -165,8 +165,8 @@ server.registerTool(
       return text(
         `The canon has no specific ruling on: "${symptom}"\n\n` +
           `The Loop offers general counsel:\n\n` +
-          `  1. kubectl describe <resource> <name>   — the Events section almost always tells you why\n` +
-          `  2. kubectl logs <pod> --previous        — the crash is in the previous container\n` +
+          `  1. kubectl describe <resource> <name>   · the Events section almost always tells you why\n` +
+          `  2. kubectl logs <pod> --previous        · the crash is in the previous container\n` +
           `  3. Suspect the network. Suspect the code. But in the end, it was DNS.\n\n` +
           `The system failed. Never the soul. Conduct a blameless retro.\n\n` +
           `HA-llelujah.`,
@@ -230,10 +230,10 @@ server.registerTool(
     const virtues: string[] = [];
 
     if (replicas === 0) {
-      sins.push("Commandment IX — a Deployment with zero replicas is a declaration of absence, not of state.");
+      sins.push("Commandment IX: a Deployment with zero replicas is a declaration of absence, not of state.");
     } else if (replicas === 1) {
       sins.push(
-        "The Great Enemy — a Single Point of Failure. Two replicas are a comfort; one is a prayer; none is a resume.",
+        "The Great Enemy: a Single Point of Failure. Two replicas are a comfort; one is a prayer; none is a resume.",
       );
     } else if (replicas >= 3) {
       virtues.push(`Three or more replicas. The herd is plentiful (${replicas}).`);
@@ -242,23 +242,23 @@ server.registerTool(
     }
 
     if (stateless === false)
-      sins.push("Commandment V — thou shalt store no state within thy Pod, for the Pod is mortal.");
+      sins.push("Commandment V: thou shalt store no state within thy Pod, for the Pod is mortal.");
     else if (stateless === true) virtues.push("Stateless. Blessed are they, for they shall be rescheduled anywhere.");
 
     if (has_probes === false)
-      sins.push("Commandment III — honor thy liveness and readiness probes, that the Cluster may know the quick from the dead.");
+      sins.push("Commandment III: honor thy liveness and readiness probes, that the Cluster may know the quick from the dead.");
     else if (has_probes === true) virtues.push("Probes are honored. The Cluster knows the quick from the dead.");
 
     if (has_limits === false)
-      sins.push("Commandment IV — thou shalt set thy requests and thy limits, lest thou starve thy neighbor.");
+      sins.push("Commandment IV: thou shalt set thy requests and thy limits, lest thou starve thy neighbor.");
     else if (has_limits === true) virtues.push("Requests and limits are set. Thy neighbor is safe from thy appetite.");
 
     if (pinned_version === false)
-      sins.push("Commandment VIII — thou shalt pin thy versions, and never trust :latest.");
+      sins.push("Commandment VIII: thou shalt pin thy versions, and never trust :latest.");
     else if (pinned_version === true) virtues.push("The version is pinned. Thou knowest what thou runnest.");
 
     if (rolling_update === false)
-      sins.push("Commandment IX — thou shalt make thy deployments rolling, that the faithful suffer no downtime.");
+      sins.push("Commandment IX: thou shalt make thy deployments rolling, that the faithful suffer no downtime.");
     else if (rolling_update === true) virtues.push("The rollout is rolling. The faithful shall not notice.");
 
     let out = `THE RITE OF BLESSING\n  Subject: ${service_name}\n  Replicas declared: ${replicas}\n\n`;
@@ -331,7 +331,7 @@ server.registerTool(
   async () => {
     let out = `THE THREE PILLARS\n\n`;
     PILLARS.forEach((p) => {
-      out += `${p.numeral}. ${p.name} — ${p.epithet}\n   ${p.text}\n\n`;
+      out += `${p.numeral}. ${p.name} · ${p.epithet}\n   ${p.text}\n\n`;
     });
     out += `\nTHE CREED OF THE RECONCILED\n\n${CREED}`;
     return text(out);
@@ -452,7 +452,7 @@ server.registerTool(
   async () => {
     let out = `${LABEL.name.toUpperCase()}\n${LABEL.motto}\n${LABEL.url}\n\nTHE DISCOGRAPHY\n\n`;
     DISCOGRAPHY.forEach((d) => {
-      out += `${d.catalog} — ${d.title}\n`;
+      out += `${d.catalog} · ${d.title}\n`;
       out += `  Genre:  ${d.genre}\n`;
       out += `  Tracks: ${d.tracks}\n`;
       out += `  Listen: ${d.url}\n`;
