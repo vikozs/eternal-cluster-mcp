@@ -1,4 +1,4 @@
-# Setup Guide — Eternal Cluster MCP
+# Setup Guide: Eternal Cluster MCP
 
 Everything you need to do, in order. Written for Windows and PowerShell, since that is your setup.
 
@@ -6,7 +6,7 @@ There are three stages. **Stage 1 gets it working on your own machine in about 1
 
 ---
 
-# Stage 1 — Run it locally
+# Stage 1: Run it locally
 
 ## Step 1. Check you have Node.js
 
@@ -62,7 +62,7 @@ It will print a URL, something like `http://localhost:6274`, and open your brows
 
 1. Click **Connect** (the command and arguments are pre-filled)
 2. Go to the **Tools** tab
-3. Click **List Tools** — you should see all 10
+3. Click **List Tools**: you should see all 10
 4. Click `diagnose_incident`, type `CrashLoopBackOff` into the symptom box, click **Run Tool**
 
 If you get scripture back, the server works. Press `Ctrl+C` in PowerShell to stop the Inspector.
@@ -102,7 +102,7 @@ Save and close Notepad.
 
 ## Step 6. Restart Claude Desktop
 
-Fully quit it. Not just closing the window — right-click the tray icon and choose Quit, or end it in Task Manager. Then reopen.
+Fully quit it. Not just closing the window: right-click the tray icon and choose Quit, or end it in Task Manager. Then reopen.
 
 ## Step 7. Try it
 
@@ -128,7 +128,7 @@ The most common causes are a typo in the JSON path, single backslashes instead o
 
 ---
 
-# Stage 2 — Publish it to npm
+# Stage 2: Publish it to npm
 
 This is what makes it installable by anyone with a one-line config. Optional, but it is the whole point of building it.
 
@@ -217,7 +217,7 @@ npm publish
 
 ---
 
-# Stage 3 — Put it on GitHub
+# Stage 3: Put it on GitHub
 
 ## Step 1. Create the repository
 
@@ -269,7 +269,7 @@ GitHub now runs an **MCP Registry** at `github.com/mcp`. There is also the commu
 
 ---
 
-# Stage 4 — Tell people
+# Stage 4: Tell people
 
 You already have the audience. In rough order of value:
 
